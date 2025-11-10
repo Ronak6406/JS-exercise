@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="Calculator.css">
+    <script src="Calculator.js"></script>
+
+</head>
+<body>
+    <div class="container">
+         <div class="Calculator">
+            <div class="output">
+                <input type="button" id="output" placeholder="dfghjk">
+            </div>
+            <div class="body">
+                <div class="row">
+                    <input type="button" onclick="ac()" value="AC" >
+                    <input type="button" disabled  value="+/-" >
+                    <input type="button" disabled value="%" >
+                    <input type="button" onclick="display('/')" value="/" id="yellow">
+
+                </div>
+
+                 <div class="row">
+                    <input type="button" onclick="display(7)"  value="7" id="number">
+                    <input type="button" onclick="display(8)"  value="8" id="number">
+                    <input type="button" onclick="display(9)"  value="9" id="number">
+                    <input type="button" onclick="display('*')"  value="*" id="yellow">
+                    
+                    </div>
+
+                 <div class="row">
+                    <input type="button" onclick="display(4)" value="4" id="number">
+                    <input type="button" onclick="display(5)" value="5" id="number">
+                    <input type="button" onclick="display(6)" value="6" id="number">
+                    <input type="button" onclick="display('-')" value="-" id="yellow">
+
+                    </div>
+
+                 <div class="row">
+                    <input type="button" onclick="display(1)" value="1" id="number">
+                    <input type="button" onclick="display(2)" value="2" id="number">
+                    <input type="button" onclick="display(3)" value="3" id="number">
+                    <input type="button" onclick="display('+')" value="+" id="yellow">
+
+                    </div>
+
+                 <div class="row1">
+                    <input type="button" onclick="display(0)" value="0" id="AC">
+                    <input type="button" onclick="display('.')" value="." id="minus">
+                    <input type="button" onclick="solve()"  value="=" id="minus">
+                     
+                    </div>
+            </div>
+         </div>
+    </div>
+    
+</body>
+</html>
